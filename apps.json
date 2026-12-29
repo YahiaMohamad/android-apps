@@ -29,7 +29,7 @@
         "shots/miqat4.jpg",
         "shots/miqat5.jpg"
       ],
-      "apk": "https://github.com/YahiaMohamad/adhan/releases/latest",
+      "apk": "https://github.com/YahiaMohamad/adhan/releases/latest/download/miqat.apk",
       "visible": true
     },
     {
@@ -54,7 +54,7 @@
       "icon": "icons/tumaanina.png",
       "screenshots": [
         "shots/tumaanina1.jpg",
-        "shots/tumaanina2.jpg",
+        "shots/tumaanina4.jpg",
         "shots/tumaanina3.jpg"
       ],
       "apk": "https://github.com/YahiaMohamad/azkar/releases/latest/download/tumaanina.apk",
