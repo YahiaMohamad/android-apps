@@ -1,10 +1,10 @@
 {
   "com.tathbeet.app": {
-    "versionCode": 55,
+    "versionCode": 61,
     "versionName": "0.5",
-    "url": "https://github.com/YahiaMohamad/tathbeet/releases/download/build-55/tathbeet.apk",
-    "sha256": "2148916cafac148e23299ba57773122f68770a2b084031e6c4e6494c4fe7d52b",
-    "size": 3222282
+    "url": "https://github.com/YahiaMohamad/tathbeet/releases/download/build-61/tathbeet.apk",
+    "sha256": "9ece590b3542870aadfa487fbff6f14811b87edfdf0d9c6e27946d8a3db60e81",
+    "size": 3448414
   },
   "com.salahpath.app.adhan": {
     "versionCode": 5027,
@@ -14,24 +14,24 @@
     "size": 39666572
   },
   "com.mashhood.app": {
-    "versionCode": 20,
-    "versionName": "0.8",
-    "url": "https://github.com/YahiaMohamad/mashhood/releases/download/build-20/mashhood.apk",
-    "sha256": "d27ff55718ae7f06e60577aaee0d0f15e6b4de486ed8831fbfeb9e5b0dec80f2",
-    "size": 4822648
+    "versionCode": 21,
+    "versionName": "0.9",
+    "url": "https://github.com/YahiaMohamad/mashhood/releases/download/build-21/mashhood.apk",
+    "sha256": "0456efbb17685102b3e4dd4daff61d01cd7aae65b0f49fe2a334c352673466cd",
+    "size": 4834974
   },
   "com.salahpath.app.azkar": {
-    "versionCode": 3014,
-    "versionName": "2.1.0",
-    "url": "https://github.com/YahiaMohamad/azkar/releases/download/build-14/tumaanina.apk",
-    "sha256": "858e7bcf0215458ef7e40a40c3b86d6631c6fd0dfd6eabc986a13259f7a6b2c7",
-    "size": 61031721
+    "versionCode": 3018,
+    "versionName": "2.2.0",
+    "url": "https://github.com/YahiaMohamad/azkar/releases/download/build-18/tumaanina.apk",
+    "sha256": "d372859af0a98a326e5549045847eeb0c3994be3ba4d6bac1a4fc16ab07e8508",
+    "size": 61097337
   },
   "com.mithqal.app": {
-    "versionCode": 104,
-    "versionName": "0.2.0",
-    "url": "https://github.com/YahiaMohamad/mithqal/releases/download/build-4/mithqal.apk",
-    "sha256": "f166b945fb330df9853a248dc0089e922080d56b9df8af53b84bb95d7a36cbf4",
-    "size": 60458830
+    "versionCode": 107,
+    "versionName": "0.4.0",
+    "url": "https://github.com/YahiaMohamad/mithqal/releases/download/build-7/mithqal.apk",
+    "sha256": "9b059e9d33f0e5c1f9a65f9d057977bb82ec2a4f693db6531f3dcb6aeacb3a1f",
+    "size": 60491602
   }
 }
