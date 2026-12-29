@@ -1,0 +1,37 @@
+{
+  "com.tathbeet.app": {
+    "versionCode": 55,
+    "versionName": "0.5",
+    "url": "https://github.com/YahiaMohamad/tathbeet/releases/download/build-55/tathbeet.apk",
+    "sha256": "2148916cafac148e23299ba57773122f68770a2b084031e6c4e6494c4fe7d52b",
+    "size": 3222282
+  },
+  "com.salahpath.app.adhan": {
+    "versionCode": 5027,
+    "versionName": "2.1.2",
+    "url": "https://github.com/YahiaMohamad/adhan/releases/download/v2.1.2/miqat.apk",
+    "sha256": "0816155cb3e06ac63e24bada052f19be5f1229bcaf12eab07b63a09d696460e6",
+    "size": 39666572
+  },
+  "com.mashhood.app": {
+    "versionCode": 17,
+    "versionName": "0.7.1",
+    "url": "https://github.com/YahiaMohamad/mashhood/releases/download/build-17/mashhood.apk",
+    "sha256": "27c8fa9cf2a422641fa62403116ad3331c9229491e5f4fbaabc71752bf4bc98a",
+    "size": 4806188
+  },
+  "com.salahpath.app.azkar": {
+    "versionCode": 3014,
+    "versionName": "2.1.0",
+    "url": "https://github.com/YahiaMohamad/azkar/releases/download/build-14/tumaanina.apk",
+    "sha256": "858e7bcf0215458ef7e40a40c3b86d6631c6fd0dfd6eabc986a13259f7a6b2c7",
+    "size": 61031721
+  },
+  "com.mithqal.app": {
+    "versionCode": 104,
+    "versionName": "0.2.0",
+    "url": "https://github.com/YahiaMohamad/mithqal/releases/download/build-4/mithqal.apk",
+    "sha256": "f166b945fb330df9853a248dc0089e922080d56b9df8af53b84bb95d7a36cbf4",
+    "size": 60458830
+  }
+}
