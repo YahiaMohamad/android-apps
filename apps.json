@@ -59,6 +59,20 @@
       ],
       "apk": "https://github.com/YahiaMohamad/azkar/releases/latest/download/tumaanina.apk",
       "visible": true
+    },
+    {
+      "id": "com.mithqal.app",
+      "name": "مثقال",
+      "tagline": "فرصتك دلوقتي",
+      "description": "فرص أجر على حسب وقتك وحالك، وكل واحدة معاها حديثها ومصدره. من غير نت ومن غير إعلانات.",
+      "icon": "icons/mithqal.png",
+      "screenshots": [
+        "shots/mithqal1.jpg",
+        "shots/mithqal2.jpg",
+        "shots/mithqal3.jpg"
+      ],
+      "apk": "https://github.com/YahiaMohamad/mithqal/releases/latest/download/mithqal.apk",
+      "visible": true
     }
   ]
 }
