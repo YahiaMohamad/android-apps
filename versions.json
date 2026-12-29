@@ -7,11 +7,11 @@
     "size": 3448414
   },
   "com.salahpath.app.adhan": {
-    "versionCode": 5027,
-    "versionName": "2.1.2",
-    "url": "https://github.com/YahiaMohamad/adhan/releases/download/v2.1.2/miqat.apk",
-    "sha256": "0816155cb3e06ac63e24bada052f19be5f1229bcaf12eab07b63a09d696460e6",
-    "size": 39666572
+    "versionCode": 5028,
+    "versionName": "2.2.0",
+    "url": "https://github.com/YahiaMohamad/adhan/releases/download/v2.2.0/miqat.apk",
+    "sha256": "c02d320f1976e08800cb70b45197882cbe54de6852eeb6038ee02218b16710ff",
+    "size": 44151296
   },
   "com.mashhood.app": {
     "versionCode": 21,
@@ -28,10 +28,10 @@
     "size": 61097337
   },
   "com.mithqal.app": {
-    "versionCode": 107,
-    "versionName": "0.4.0",
-    "url": "https://github.com/YahiaMohamad/mithqal/releases/download/build-7/mithqal.apk",
-    "sha256": "9b059e9d33f0e5c1f9a65f9d057977bb82ec2a4f693db6531f3dcb6aeacb3a1f",
-    "size": 60491602
+    "versionCode": 112,
+    "versionName": "0.5.0",
+    "url": "https://github.com/YahiaMohamad/mithqal/releases/download/build-12/mithqal.apk",
+    "sha256": "116b4e91d7150bd2de2764861edae44a5b1c9460d5f22e32890f98b3536e42d1",
+    "size": 60868962
   }
 }
