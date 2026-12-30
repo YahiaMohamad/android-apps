@@ -11,9 +11,9 @@
       "description": "سجّل أخطاء الحفظ على كلمات مصحف المدينة وراجعها، مع شيخك أو لوحدك.",
       "icon": "icons/tathbeet2.png",
       "screenshots": [
-        "shots/tathbeet1.jpg",
-        "shots/tathbeet2.jpg",
-        "shots/tathbeet3.jpg"
+        "shots/tathbeet4.jpg",
+        "shots/tathbeet5.jpg",
+        "shots/tathbeet6.jpg"
       ],
       "apk": "https://github.com/YahiaMohamad/tathbeet/releases/latest/download/tathbeet.apk",
       "visible": true
