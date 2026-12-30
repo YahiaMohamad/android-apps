@@ -28,10 +28,10 @@
     "size": 61097337
   },
   "com.mithqal.app": {
-    "versionCode": 112,
-    "versionName": "0.5.0",
-    "url": "https://github.com/YahiaMohamad/mithqal/releases/download/build-12/mithqal.apk",
-    "sha256": "116b4e91d7150bd2de2764861edae44a5b1c9460d5f22e32890f98b3536e42d1",
-    "size": 60868962
+    "versionCode": 117,
+    "versionName": "0.6.0",
+    "url": "https://github.com/YahiaMohamad/mithqal/releases/download/build-17/mithqal.apk",
+    "sha256": "39983535525d7f743c98af08e281b8083d6a1a83515bf4bc51e15ba02d5c12fb",
+    "size": 61282815
   }
 }
