@@ -14,10 +14,10 @@
     "size": 44081634
   },
   "com.mashhood.app": {
-    "versionCode": 23,
-    "versionName": "0.10",
-    "url": "https://github.com/YahiaMohamad/mashhood/releases/download/build-23/mashhood.apk",
-    "sha256": "88ab5a5f0eef919fe5ecb3375da6b4900b0e8481fe34516886143909b45a514d",
+    "versionCode": 25,
+    "versionName": "0.10.1",
+    "url": "https://github.com/YahiaMohamad/mashhood/releases/download/build-25/mashhood.apk",
+    "sha256": "69cc05ffdf450bd01ae45a2ec66d6a5913f9faa1578bdb750cae62766746b10d",
     "size": 4857649
   },
   "com.salahpath.app.azkar": {
