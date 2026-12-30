@@ -1,31 +1,31 @@
 {
   "com.tathbeet.app": {
-    "versionCode": 61,
-    "versionName": "0.5",
-    "url": "https://github.com/YahiaMohamad/tathbeet/releases/download/build-61/tathbeet.apk",
-    "sha256": "9ece590b3542870aadfa487fbff6f14811b87edfdf0d9c6e27946d8a3db60e81",
-    "size": 3448414
+    "versionCode": 66,
+    "versionName": "0.6",
+    "url": "https://github.com/YahiaMohamad/tathbeet/releases/download/build-66/tathbeet.apk",
+    "sha256": "b3b06c7e604fc9d1cfaf831c523708a1d741009b88bdd2233b263e3b7be0df6a",
+    "size": 4391806
   },
   "com.salahpath.app.adhan": {
-    "versionCode": 5028,
-    "versionName": "2.2.0",
-    "url": "https://github.com/YahiaMohamad/adhan/releases/download/v2.2.0/miqat.apk",
-    "sha256": "c02d320f1976e08800cb70b45197882cbe54de6852eeb6038ee02218b16710ff",
-    "size": 44151296
+    "versionCode": 5029,
+    "versionName": "2.3.0",
+    "url": "https://github.com/YahiaMohamad/adhan/releases/download/v2.3.0/miqat.apk",
+    "sha256": "3ae77ab946ec9b52cea24ea41e01e6dde7137fafd54f369c67b8bff697c47682",
+    "size": 44081634
   },
   "com.mashhood.app": {
-    "versionCode": 21,
-    "versionName": "0.9",
-    "url": "https://github.com/YahiaMohamad/mashhood/releases/download/build-21/mashhood.apk",
-    "sha256": "0456efbb17685102b3e4dd4daff61d01cd7aae65b0f49fe2a334c352673466cd",
-    "size": 4834974
+    "versionCode": 23,
+    "versionName": "0.10",
+    "url": "https://github.com/YahiaMohamad/mashhood/releases/download/build-23/mashhood.apk",
+    "sha256": "88ab5a5f0eef919fe5ecb3375da6b4900b0e8481fe34516886143909b45a514d",
+    "size": 4857649
   },
   "com.salahpath.app.azkar": {
-    "versionCode": 3018,
-    "versionName": "2.2.0",
-    "url": "https://github.com/YahiaMohamad/azkar/releases/download/build-18/tumaanina.apk",
-    "sha256": "d372859af0a98a326e5549045847eeb0c3994be3ba4d6bac1a4fc16ab07e8508",
-    "size": 61097337
+    "versionCode": 3020,
+    "versionName": "2.3.0",
+    "url": "https://github.com/YahiaMohamad/azkar/releases/download/build-20/tumaanina.apk",
+    "sha256": "2ab8cc9adb9e5ff8ca2511f6615282812b8a7c97c343544f78d23cfbdce6c151",
+    "size": 61049285
   },
   "com.mithqal.app": {
     "versionCode": 117,
