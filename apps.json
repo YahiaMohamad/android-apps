@@ -25,9 +25,9 @@
       "description": "أذان الصلوات الخمس بتوقيت القاهرة، وبعد ما تنزّل صوت المؤذن مرة بيشتغل من غير نت. ومعاه ويدجت فيه الصلاة الجاية.",
       "icon": "icons/miqat.png",
       "screenshots": [
-        "shots/miqat3.jpg",
-        "shots/miqat4.jpg",
-        "shots/miqat5.jpg"
+        "shots/miqat6.jpg",
+        "shots/miqat7.jpg",
+        "shots/miqat8.jpg"
       ],
       "apk": "https://github.com/YahiaMohamad/adhan/releases/latest/download/miqat.apk",
       "visible": true
