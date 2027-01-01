@@ -14,11 +14,11 @@
     "size": 44023052
   },
   "com.mashhood.app": {
-    "versionCode": 26,
-    "versionName": "0.10.2",
-    "url": "https://github.com/YahiaMohamad/mashhood/releases/download/build-26/mashhood.apk",
-    "sha256": "76ec280a70f4949cbb081924fd36e5d261eb190171b35b8f70c5fbe01bc18453",
-    "size": 4857714
+    "versionCode": 27,
+    "versionName": "0.11",
+    "url": "https://github.com/YahiaMohamad/mashhood/releases/download/build-27/mashhood.apk",
+    "sha256": "75c763e6bf8bf0c721d77ecb0c546fea3fdb1b5d22aa3ec756add6e69f2a1560",
+    "size": 4858302
   },
   "com.salahpath.app.azkar": {
     "versionCode": 3024,
@@ -28,10 +28,10 @@
     "size": 62023857
   },
   "com.mithqal.app": {
-    "versionCode": 125,
-    "versionName": "0.7.1",
-    "url": "https://github.com/YahiaMohamad/mithqal/releases/download/build-25/mithqal.apk",
-    "sha256": "eed549bcc59934e319debc493bb4a9a1f4da3bc7ff05df1ea48e1e224c37d470",
-    "size": 62310128
+    "versionCode": 129,
+    "versionName": "0.8.0",
+    "url": "https://github.com/YahiaMohamad/mithqal/releases/download/test-29/mithqal.apk",
+    "sha256": "6466b6ff1f1a2104c29be0fd8df036438ff3e33fd4c06623ffbf08b246a8a4fa",
+    "size": 62561464
   }
 }
