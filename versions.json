@@ -7,11 +7,11 @@
     "size": 4607911
   },
   "com.salahpath.app.adhan": {
-    "versionCode": 5030,
-    "versionName": "2.3.1",
-    "url": "https://github.com/YahiaMohamad/adhan/releases/download/v2.3.1/miqat.apk",
-    "sha256": "1cda45bca9fa554b73ac0942acf4ea34d3ddebe9bb344f59d97f630d45994141",
-    "size": 44023052
+    "versionCode": 6037,
+    "versionName": "2.4.0",
+    "url": "https://github.com/YahiaMohamad/adhan/releases/download/v2.4.0/miqat.apk",
+    "sha256": "d7cc91ddf4756cd90f553ded585bdba96c87a64d2e8ffb7ebef91f7c183206a2",
+    "size": 44187024
   },
   "com.mashhood.app": {
     "versionCode": 27,
