@@ -9,11 +9,11 @@
       "name": "تثبيت",
       "tagline": "حتى لا يتفلَّت",
       "description": "سجّل أخطاء الحفظ على كلمات مصحف المدينة وراجعها، مع شيخك أو لوحدك.",
-      "icon": "icons/tathbeet2.png",
+      "icon": "icons/tathbeet3.png",
       "screenshots": [
-        "shots/tathbeet4.jpg",
-        "shots/tathbeet5.jpg",
-        "shots/tathbeet6.jpg"
+        "shots/tathbeet7.jpg",
+        "shots/tathbeet8.jpg",
+        "shots/tathbeet9.jpg"
       ],
       "apk": "https://github.com/YahiaMohamad/tathbeet/releases/latest/download/tathbeet.apk",
       "visible": true
