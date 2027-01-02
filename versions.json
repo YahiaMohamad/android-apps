@@ -1,10 +1,10 @@
 {
   "com.tathbeet.app": {
-    "versionCode": 68,
-    "versionName": "0.6",
-    "url": "https://github.com/YahiaMohamad/tathbeet/releases/download/build-68/tathbeet.apk",
-    "sha256": "66c6c064a52d2dc2375e71738227f378f35c3ea5574e00b5ddf645dd31a3d10e",
-    "size": 4607911
+    "versionCode": 78,
+    "versionName": "0.7",
+    "url": "https://github.com/YahiaMohamad/tathbeet/releases/download/build-78/tathbeet.apk",
+    "sha256": "d7a8f63c1aa3f424c5e94e6692e4e7e5cf639ec64881f51fa1d8289a2211025f",
+    "size": 4625143
   },
   "com.salahpath.app.adhan": {
     "versionCode": 6037,
@@ -14,10 +14,10 @@
     "size": 44187024
   },
   "com.mashhood.app": {
-    "versionCode": 28,
-    "versionName": "0.12",
-    "url": "https://github.com/YahiaMohamad/mashhood/releases/download/test-28/mashhood.apk",
-    "sha256": "849f3b96bad9096ca715b75531fac1e38ac5e5335d4e0a31b3c52d0b521d3019",
+    "versionCode": 30,
+    "versionName": "0.13",
+    "url": "https://github.com/YahiaMohamad/mashhood/releases/download/build-30/mashhood.apk",
+    "sha256": "f392913767ed511a59f82d47b037588af4e1ea8f82e504382e3540bdd56c21fc",
     "size": 4858302
   },
   "com.salahpath.app.azkar": {
