@@ -1,10 +1,10 @@
 {
   "com.tathbeet.app": {
-    "versionCode": 78,
-    "versionName": "0.7",
-    "url": "https://github.com/YahiaMohamad/tathbeet/releases/download/build-78/tathbeet.apk",
-    "sha256": "d7a8f63c1aa3f424c5e94e6692e4e7e5cf639ec64881f51fa1d8289a2211025f",
-    "size": 4625143
+    "versionCode": 97,
+    "versionName": "0.8",
+    "url": "https://github.com/YahiaMohamad/tathbeet/releases/download/build-97/tathbeet.apk",
+    "sha256": "da2d30c77428501d5e5af12a6aa76c76ee220ff8859fc33146ba7fbf6535958b",
+    "size": 5106796
   },
   "com.salahpath.app.adhan": {
     "versionCode": 6037,
